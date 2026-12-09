@@ -24,8 +24,4 @@ Only the **encrypted** version of a document is committed here. The readable ori
 
 ## Documents
 
-Keep this list short and without sensitive details. The titles below are visible to everyone.
-
-| Folder | What it is |
-|---|---|
-| _(none yet)_ | |
+Documents are deliberately not listed here. Each one has an unguessable folder name, and the owner keeps the list privately. Everything in this repository, including folder names, is visible to everyone.
