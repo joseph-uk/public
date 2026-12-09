@@ -1,0 +1,7 @@
+# Never commit readable originals or passwords
+*.plain.html
+*.password
+*.env
+.env*
+encrypted/
+node_modules/
