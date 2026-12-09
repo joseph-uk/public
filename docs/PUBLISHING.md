@@ -40,14 +40,14 @@ python3 -m http.server 8000
 
 Open `http://localhost:8000/reports/NAME/`, enter the password and confirm the document appears. Stop the server with Ctrl+C. Also confirm that a wrong password is refused.
 
-## 4. Add it to the document list
+## 4. Do not list it
 
-Add one row to the table in `README.md`. Keep the description short and free of sensitive details because everyone can read it.
+Documents are not listed in `README.md` or anywhere else in this repository, and the front page is blank. Give `NAME` an unguessable suffix (for example `notes-8f3a2c`) so that only people given the link can find it. Keep your own private list of which folder holds which document.
 
 ## 5. Commit and push
 
 ```bash
-git add reports/NAME README.md
+git add reports/NAME
 git commit -m "Add NAME (encrypted)"
 git push
 ```
@@ -77,4 +77,5 @@ Removing a document removes it from the live site only. Anyone who already has t
 - [ ] I am publishing the **encrypted** file, not the readable original.
 - [ ] The password is not written in any file, commit message or the README.
 - [ ] The document contains no secrets (see `ENCRYPTION.md`).
-- [ ] The README row and folder name reveal nothing sensitive.
+- [ ] The folder name reveals nothing sensitive and the document is not listed anywhere.
+- [ ] If the password is shorter than 14 characters, the owner has knowingly accepted that (StatiCrypt asks for confirmation; `--short` skips the question).
